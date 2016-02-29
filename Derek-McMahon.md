@@ -1,1 +1,1 @@
-Hello World! [Amber's wiki](https://github.com/jnayak1/cs3240-s16-team16/wiki)
+Hello World! [Amber's wiki](https://github.com/jnayak1/cs3240-s16-team16/wiki/Amber-Lee)
